@@ -33,6 +33,7 @@ public class Patient {
 
     private String email;
 
+    @Column(unique = true)
     private String nationalId;
 
     private String address;
