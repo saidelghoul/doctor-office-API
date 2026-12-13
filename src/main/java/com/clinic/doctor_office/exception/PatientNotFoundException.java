@@ -1,8 +1,9 @@
 package com.clinic.doctor_office.exception;
 
-// Placeholder: will be thrown by PatientService and mapped to HTTP 404 later.
+/**
+ * Thrown by PatientService when no patient has the given id. Mapped to HTTP 404.
+ */
 public class PatientNotFoundException extends RuntimeException {
-
     public PatientNotFoundException(Long id) {
         super("Patient not found: " + id);
     }
